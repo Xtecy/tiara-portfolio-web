@@ -2,7 +2,7 @@
 
 An editorial interior design portfolio built for **Akifah Destiara "Tiara" Herlambang**, presenting residential, retail, workplace, hospitality, competition, and furniture studies with a zero-code CMS workflow for non-technical content updates.
 
-**Live URL:** _Pending Vercel deployment_
+**Live URL:** https://tiara-interior.vercel.app
 
 ---
 
