@@ -1,6 +1,6 @@
 # Tiara Herlambang — Interior Design Portfolio
 
-An editorial interior design portfolio built for **Akifah Destiara "Tiara" Herlambang**, presenting residential, retail, workplace, hospitality, competition, and furniture studies with a zero-code CMS workflow for non-technical content updates.
+An interior design portfolio built for **Akifah Destiara "Tiara" Herlambang**. It covers residential, retail, workplace, hospitality, competition, and furniture work, with a CMS setup for code-free content updates.
 
 **Live URL:** https://tiara-interior.vercel.app
 
@@ -8,9 +8,9 @@ An editorial interior design portfolio built for **Akifah Destiara "Tiara" Herla
 
 ## Overview
 
-The application is designed around an architectural monograph aesthetic (`DESIGN.md`, `PRODUCT.md`): warm limestone and travertine neutrals, `Instrument Serif` display typography, `Hanken Grotesk` editorial copy, `Fragment Mono` spatial metadata, and full-bleed 3D renders and drawings.
+The site uses an architectural monograph layout (`DESIGN.md`, `PRODUCT.md`): warm limestone and travertine neutrals, `Instrument Serif` for headings, `Hanken Grotesk` for body text, `Fragment Mono` for project specs, and full-bleed 3D renders and drawings.
 
-All portfolio content—projects, gallery plates, biography, studio chronology, tools, services, contact details, and resume PDF—is managed through an embedded Sanity Studio so the portfolio owner can publish or update work without touching code or redeploying.
+All portfolio content (projects, gallery plates, biography, studio chronology, tools, services, contact details, and resume PDF) is managed in an embedded Sanity Studio, so the owner can publish or update work without touching code or redeploying.
 
 ---
 
@@ -18,12 +18,12 @@ All portfolio content—projects, gallery plates, biography, studio chronology, 
 
 - **Next.js App Router & Component Caching:** Built on Next.js `16.5.3` with `cacheComponents: true` and `partialPrefetching: true` (`next.config.ts`).
 - **Route Group Isolation:**
-  - Public routes live under `src/app/(site)/`: `/` (Home / Selected Works), `/projects` (filterable index by category and affiliation), `/projects/[slug]` (case-study monograph), and `/about` (practice, chronology, and contact).
-  - Embedded Sanity Studio lives at `/studio` (`src/app/studio/[[...tool]]/page.tsx`) outside the `(site)` group so Studio chrome and styles remain isolated from the public site.
-- **Typed GROQ Queries & Caching:** `src/sanity/lib/queries.ts` and `src/sanity/lib/types.ts` define typed `defineQuery` GROQ queries wrapped in `'use cache'`, `cacheLife('hours')`, and granular `cacheTag`s (`profile`, `projects`, `project`, `project:<slug>`), with graceful fallbacks when Sanity is unconfigured or empty.
+  - Public routes live under `src/app/(site)/`: `/` (Home / Selected Works), `/projects` (filterable index by category and affiliation), `/projects/[slug]` (project case study), and `/about` (practice, chronology, and contact).
+  - Embedded Sanity Studio lives at `/studio` (`src/app/studio/[[...tool]]/page.tsx`) outside the `(site)` group so Studio chrome and styles stay isolated from the public site.
+- **Typed GROQ Queries & Caching:** `src/sanity/lib/queries.ts` and `src/sanity/lib/types.ts` define typed `defineQuery` GROQ queries wrapped in `'use cache'`, `cacheLife('hours')`, and `cacheTag`s (`profile`, `projects`, `project`, `project:<slug>`), with fallbacks when Sanity is unconfigured or empty.
 - **Sanity Image CDN & Hotspot Cropping:** `src/sanity/lib/image.ts` and `src/lib/project-labels.ts` build responsive `cdn.sanity.io` URLs via `@sanity/image-url` with `auto('format')`, LQIP blur placeholders, and hotspot-driven CSS `object-position`.
 - **On-Demand ISR Webhook:** `POST /api/revalidate` (`src/app/api/revalidate/route.ts`) verifies webhook signatures via `parseBody` from `next-sanity/webhook` against `SANITY_REVALIDATE_SECRET` and calls `revalidateTag(tag, 'max')` for `_type`, `projects`, and `project:<slug>`.
-- **Content Modeling & Attribution Integrity:** Enforces a singleton `profile` document in Sanity Desk Structure (`src/sanity/structure.ts` and `sanity.config.ts`), alongside explicit `affiliation`, `status`, `clientLabel`, and `attributionNote` fields in `project` (`src/sanity/schemaTypes/projectType.ts`) for accurate studio, internship, freelance, and academic attribution.
+- **Content Modeling & Attribution:** Enforces a singleton `profile` document in Sanity Desk Structure (`src/sanity/structure.ts` and `sanity.config.ts`), and adds `affiliation`, `status`, `clientLabel`, and `attributionNote` fields to `project` (`src/sanity/schemaTypes/projectType.ts`) to record studio, internship, freelance, and academic credit.
 
 ---
 
@@ -78,10 +78,10 @@ All portfolio content—projects, gallery plates, biography, studio chronology, 
 1. Open `/studio` on the live site (or `http://localhost:3000/studio` locally) and sign in with an authorized Sanity account.
 2. **Profile & Site Settings:** Update the single **Profile & Site Settings** document to edit the headline, biography, portrait (with hotspot focal point), experience chronology, services, tools, contact details, or resume PDF.
 3. **Projects:** Open **Projects** to create or edit a case study:
-   - Enter the **Title** and click **Generate** on **Slug**.
-   - Set **Category**, **Affiliation**, **Status**, **Year**, **Location**, **Area (sqm)**, and any **Attribution Note** or anonymized **Client Label**.
-   - Upload the **Cover Image** and **Gallery** plates with descriptive **Alternative Text** and captions.
-   - Toggle **Featured** and set **Display Order** to control placement on the home page and project index.
+  - Enter the **Title** and click **Generate** on **Slug**.
+  - Set **Category**, **Affiliation**, **Status**, **Year**, **Location**, **Area (sqm)**, and any **Attribution Note** or anonymized **Client Label**.
+  - Upload the **Cover Image** and **Gallery** plates with descriptive **Alternative Text** and captions.
+  - Toggle **Featured** and set **Display Order** to control placement on the home page and project index.
 4. Click **Publish**. The Sanity webhook automatically triggers `/api/revalidate` to refresh the live site.
 
 ---
@@ -89,17 +89,17 @@ All portfolio content—projects, gallery plates, biography, studio chronology, 
 ## Deployment & Webhook Configuration
 
 1. **Vercel (Hobby):**
-   - Import the GitHub repository into Vercel.
-   - Add `NEXT_PUBLIC_SANITY_PROJECT_ID`, `NEXT_PUBLIC_SANITY_DATASET`, and `SANITY_REVALIDATE_SECRET` in **Project Settings → Environment Variables**.
-   - Deploy the project and note the assigned production URL.
+  - Import the GitHub repository into Vercel.
+  - Add `NEXT_PUBLIC_SANITY_PROJECT_ID`, `NEXT_PUBLIC_SANITY_DATASET`, and `SANITY_REVALIDATE_SECRET` in **Project Settings → Environment Variables**.
+  - Deploy the project and note the assigned production URL.
 2. **Sanity CORS Origins:**
-   - In **sanity.io/manage → API → CORS Origins**, add your production Vercel URL (`https://<your-vercel-domain>`) and `http://localhost:3000` with **Allow credentials** enabled so `/studio` can authenticate and upload media.
+  - In **sanity.io/manage → API → CORS Origins**, add your production Vercel URL (`https://<your-vercel-domain>`) and `http://localhost:3000` with **Allow credentials** enabled so `/studio` can authenticate and upload media.
 3. **Sanity On-Demand Revalidation Webhook:**
-   - In **sanity.io/manage → API → Webhooks**, create a webhook:
-     - **URL:** `https://<your-vercel-domain>/api/revalidate`
-     - **Method:** `POST`
-     - **Dataset:** `production`
-     - **Trigger on:** Create, Update, Delete
-     - **Filter:** `_type in ["project", "profile"]`
-     - **Projection:** `{_type, slug}`
-     - **Secret:** Must match `SANITY_REVALIDATE_SECRET` in Vercel.
+  - In **sanity.io/manage → API → Webhooks**, create a webhook:
+    - **URL:** `https://<your-vercel-domain>/api/revalidate`
+    - **Method:** `POST`
+    - **Dataset:** `production`
+    - **Trigger on:** Create, Update, Delete
+    - **Filter:** `_type in ["project", "profile"]`
+    - **Projection:** `{_type, slug}`
+    - **Secret:** Must match `SANITY_REVALIDATE_SECRET` in Vercel.
