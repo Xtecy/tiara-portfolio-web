@@ -1,26 +1,81 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-limestone: #F6F3EE;
+  --color-travertine: #EDE8E0;
+  --color-ink: #1C1A17;
+  --color-umber: #635D55;
+  --color-hairline: #D9D2C7;
+  --color-teak: #8F5E38;
+  --color-teak-deep: #6E4628;
+  --radius-frame: 2px;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-limestone: var(--color-limestone);
+  --color-travertine: var(--color-travertine);
+  --color-ink: var(--color-ink);
+  --color-umber: var(--color-umber);
+  --color-hairline: var(--color-hairline);
+  --color-teak: var(--color-teak);
+  --color-teak-deep: var(--color-teak-deep);
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-sans: var(--font-hanken-grotesk), system-ui, sans-serif;
+  --font-mono: var(--font-fragment-mono), ui-monospace, monospace;
+  --radius-frame: 2px;
+  --default-transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    background-color: var(--color-limestone);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-limestone);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  ::selection {
+    background-color: var(--color-teak);
+    color: var(--color-limestone);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-teak);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.spec-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+.plate-image {
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
 }
