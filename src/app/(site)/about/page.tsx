@@ -33,7 +33,7 @@ export default async function AboutPage() {
 
         <section className="mt-12 border border-hairline bg-travertine p-8 md:p-12">
           <p className="spec-label text-umber">
-            Profile Monograph · Pending Publication
+            Profile · Pending Publication
           </p>
           <h2 className="mt-3 font-serif text-2xl leading-[1.2] text-ink md:text-3xl">
             Full biography, experience ledger, and resume will appear here once

@@ -6,7 +6,7 @@ export default function ProjectNotFound() {
       <div className="max-w-2xl border border-hairline bg-travertine p-8 md:p-12">
         <p className="spec-label text-umber">404 · Plate Not Found</p>
         <h1 className="mt-4 font-serif text-4xl leading-[1.1] tracking-[-0.015em] text-ink md:text-5xl">
-          This project monograph could not be located
+          This project could not be found
         </h1>
         <p className="mt-4 text-base leading-[1.65] text-umber">
           The requested project may have been moved, unpublished, or the URL may

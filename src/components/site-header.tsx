@@ -47,7 +47,7 @@ function SiteHeaderInteractive() {
 
   return (
     <>
-      <div className="mx-auto flex h-16 max-w-[1360px] items-center justify-between px-6 md:h-20 md:px-12 lg:px-16">
+      <div className="mx-auto flex h-14 max-w-[1360px] items-center justify-between px-6 md:h-20 md:px-12 lg:px-16">
         <Link
           href="/"
           onClick={() => setMenuOpen(false)}
@@ -102,7 +102,7 @@ function SiteHeaderInteractive() {
 
 function SiteHeaderFallback() {
   return (
-    <div className="mx-auto flex h-16 max-w-[1360px] items-center justify-between px-6 md:h-20 md:px-12 lg:px-16">
+    <div className="mx-auto flex h-14 max-w-[1360px] items-center justify-between px-6 md:h-20 md:px-12 lg:px-16">
       <Link
         href="/"
         className="font-serif text-xl tracking-[-0.015em] text-ink transition-colors hover:text-teak md:text-2xl"
@@ -119,7 +119,7 @@ function SiteHeaderFallback() {
 
 export function SiteHeader() {
   return (
-    <header className="border-b border-hairline bg-limestone">
+    <header className="sticky top-0 z-50 border-b border-hairline bg-limestone">
       <Suspense fallback={<SiteHeaderFallback />}>
         <SiteHeaderInteractive />
       </Suspense>

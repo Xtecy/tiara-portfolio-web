@@ -37,7 +37,7 @@ export default async function HomePage() {
     'Interior architecture grounded in warm timber, natural stone, and disciplined daylight'
   const shortBio =
     profile?.shortBio ||
-    'Interior designer based in South Jakarta, Indonesia. Working across residential, retail, workplace, hospitality, and bespoke furniture studies from spatial concept to 3D visualization.'
+    'I am an interior designer at Dekoruma in South Jakarta, working on residential, retail, office, hospitality, and furniture projects.'
   const location = profile?.contact?.location || 'South Jakarta, Indonesia'
 
   const selectedWorks =
@@ -67,7 +67,7 @@ export default async function HomePage() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <p className="spec-label text-umber">
-              Interior Design Monograph · {location}
+              Interior Design Portfolio · {location}
             </p>
             <h1 className="mt-5 font-serif text-[2.5rem] leading-[1.02] tracking-[-0.02em] text-ink sm:text-6xl lg:text-[4.5rem]">
               {headline}

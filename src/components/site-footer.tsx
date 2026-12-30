@@ -17,7 +17,7 @@ export async function SiteFooter() {
           </p>
           <p className="spec-label text-umber">{location}</p>
           <p className="pt-2 text-xs text-umber">
-            &copy; {displayName} &middot; Interior Design Monograph
+            &copy; {displayName} &middot; Interior Design Portfolio
           </p>
         </div>
 

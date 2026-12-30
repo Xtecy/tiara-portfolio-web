@@ -205,10 +205,10 @@ const PUBLISHED_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'A 150 sqm single-floor residence in South Tangerang with 3 bedrooms, 2 bathrooms, kitchen, dining area, living room, guest reception, laundry room, and backyard. Facing east, the layout captures morning sunlight through large front and side windows.',
+      'This 150 sqm single-floor house in South Tangerang has three bedrooms, two bathrooms, a kitchen, dining area, living room, guest reception, laundry room, and backyard. Facing east, large front and side windows bring morning sunlight into the main rooms.',
     conceptParagraphs: [
-      'This is my first studio project, where I was tasked with designing a residential house with three bedrooms and two bathrooms, incorporating cultural context into the design. I was paired with a classmate from a Javanese family who shared her family’s deep appreciation for traditional Javanese arts, as well as the story of her grandparents who once owned an anyaman (woven craft) workshop in their village.',
-      'Drawing from this heritage, the interior residential project is designed for a family of four with Javanese roots, blending traditional elements with modern Scandinavian design principles to create a warm, inspiring, and functional living space that reflects both cultural identity and contemporary aesthetics.',
+      'For my first studio project, I designed a three-bedroom, two-bathroom house around a specific cultural background. I was paired with a classmate from a Javanese family who told me about her family’s connection to traditional Javanese arts and her grandparents’ former anyaman (woven craft) workshop in their village.',
+      'Built around that story, the house is planned for a Javanese family of four. It combines woven craft and traditional Javanese details with Scandinavian simplicity so the rooms feel warm and work for everyday life.',
     ],
     deliverables: [
       'Concept & Cultural Research',
@@ -284,10 +284,10 @@ const PUBLISHED_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'A conceptual hospitality and office development in Bandung composed of two distinct yet interconnected structures, integrating commercial workplace and pet-friendly hotel functions within one multifunctional site.',
+      'This conceptual development in Bandung connects two buildings on one site: an office block and a pet-friendly hotel, bringing business and leisure spaces together.',
     conceptParagraphs: [
-      'This project explores the evolving bond between pets and their owners in the hospitality industry. While many hotels claim to be pet-friendly, they often provide little beyond access, overlooking furniture and amenities that truly support both pets and their owners.',
-      'This design concept addresses that gap by thoughtfully selecting materials, furniture, and layouts that ensure comfort for both, while maintaining a luxurious brand identity.',
+      'This studio project looks at how hotels treat guests traveling with pets. Many hotels call themselves pet-friendly because they allow animals inside, yet they stop at entry rules and overlook furniture and amenities for the animals themselves.',
+      'Here, the materials, furniture, and room layouts are chosen for both pets and their owners, keeping the comfort and look of an upscale hotel.',
     ],
     deliverables: [
       'Hospitality & Site Masterplan',
@@ -357,10 +357,10 @@ const PUBLISHED_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'An operational corporate office concept across the 25th and 26th floors of Menara BNI in Central Jakarta, incorporating decorative lightweight replica car frames rather than a retail showroom.',
+      'This conceptual two-floor office occupies the 25th and 26th floors of Menara BNI in Central Jakarta, near bus and train stations. Because the space is planned as a working office rather than a showroom, the display cars are lightweight fiber-and-metal replicas used for decoration only.',
     conceptParagraphs: [
-      'In this project, I was tasked with designing an office for the German automotive brand Porsche. I explored European interior design, focusing on clean lines and geometric forms while maintaining organic circulation.',
-      'The concept is subtly influenced by the De Stijl movement and Piet Mondrian’s work. The interior connects to Porsche’s heritage, with forms inspired by the sleek, sculpted shapes of their cars.',
+      'For this conceptual studio brief, I designed a corporate office for Porsche. I looked to European interior design, pairing clean lines and geometric forms with easy, organic movement across both floors.',
+      'The geometry draws on De Stijl and Piet Mondrian, and the interior forms borrow from the sculpted lines of Porsche’s cars.',
     ],
     deliverables: [
       'Two-Floor Space Planning',
@@ -420,9 +420,9 @@ const PUBLISHED_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'A 27.2 sqm windowless, box-shaped retail space positioned on a high-foot-traffic shopping mall bridge in South Jakarta, designed to draw passersby while expressing modern Japanese craftsmanship.',
+      'This conceptual retail project fits into a 27.2 sqm windowless box on a busy shopping mall bridge in South Jakarta. With heavy foot traffic passing between two wings of the mall, the storefront has to catch attention without breaking from the bakery’s Japanese aesthetic.',
     conceptParagraphs: [
-      'This project is designed for Francis Artisan Bakery, a Japanese brand known for its high-quality baked goods and innovative flavors. Inspired by traditional Japanese interiors and the brand’s modern, forward-thinking identity, the design blends minimalism with a contemporary touch to reflect the bakery’s dedication to craftsmanship and creativity.',
+      'Developed as a conceptual studio project for Francis Artisan Bakery, the layout draws on traditional Japanese interiors and adapts them to a modern mall setting. Minimal forms and clear visual contrast help the windowless 27.2 sqm box stand out to passing shoppers while staying consistent with the brand.',
     ],
     deliverables: [
       'Compact Retail Floorplan',
@@ -466,9 +466,9 @@ const PUBLISHED_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'Competition entry for Daikin Designer Awards 2024 situated in Kota Baru Parahyangan, developed collaboratively with university colleagues.',
+      'A conceptual residential entry for the Daikin Designer Awards 2024 in Kota Baru Parahyangan, designed with university classmates.',
     conceptParagraphs: [
-      'Together with my colleagues, we designed a tortoise-inspired house for the Daikin Designer Awards 2024. Inspired by the tortoise’s longevity and resilience, our goal was to create a timeless, durable design that could be cherished for generations.',
+      'I worked with university colleagues on this tortoise-inspired house for the Daikin Designer Awards 2024. Taking cues from the tortoise’s long life and resilience, we aimed for a durable home that families could pass down across generations.',
     ],
     deliverables: [
       'Competition Concept Development',
@@ -512,7 +512,7 @@ const PUBLISHED_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'Completed 200 sqm freelance office interior design project in Cibubur for Company A (September 2024).',
+      'A 200 sqm freelance office interior in Cibubur for Company A, completed in September 2024.',
     deliverables: ['Spatial Layout', '3D Interior Visualization'],
     featured: false,
     displayOrder: 6,
@@ -541,7 +541,7 @@ const PUBLISHED_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'Completed freelance residential apartment interior design in Kelapa Gading for Mr E (September 2024).',
+      'A freelance apartment interior in Kelapa Gading for Mr E, completed in September 2024.',
     deliverables: ['Interior Concept', '3D Interior Visualization'],
     featured: false,
     displayOrder: 7,
@@ -579,9 +579,9 @@ const PUBLISHED_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'First university furniture design assignment translating the facial geometry of a Red Fox into a compact timber stool.',
+      'My first university furniture assignment, using the Red Fox as the starting point for a stool design.',
     conceptParagraphs: [
-      'This was my first furniture design project, created as part of a university assignment. The concept draws inspiration from the Red Fox, with the pattern abstractly representing the structure of its face.',
+      'Created for a university furniture class, this stool takes its cue from the Red Fox. The pattern is an abstract study of the fox’s facial structure.',
     ],
     deliverables: ['Concept Sketching', 'Furniture Prototyping'],
     featured: false,
@@ -625,9 +625,9 @@ const PUBLISHED_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'Second university furniture design assignment combining a room divider, storage unit, and integrated cat tree for a pet-friendly hotel suite.',
+      'A multifunctional piece designed for a studio hotel room concept, combining a room divider, storage unit, and cat tree.',
     conceptParagraphs: [
-      'This is my second furniture design project, developed for a university assignment. The piece is a multifunctional room divider tailored to suit a hotel room concept explored in my studio class. It serves not only as a room divider and storage unit but also doubles as a cat tree, offering playful and resting spaces for cats.',
+      'This was my second furniture design project for a university assignment, made to fit a hotel room concept from studio class. Beyond dividing the room and holding storage, it doubles as a cat tree with spaces for cats to play and rest.',
     ],
     deliverables: ['Furniture Concept', 'Orthographic Views', '3D Modeling'],
     featured: false,
@@ -670,9 +670,9 @@ const DRAFT_BOBOS_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'Ongoing residential bedroom renovation in Pantai Indah Kapuk for Mrs J, developed from initial concept board through final 3D renderings during internship at Bobos Design.',
+      'An ongoing bedroom renovation in Pantai Indah Kapuk for Mrs J, carried from concept board to final 3D renders during my internship at Bobos Design.',
     conceptParagraphs: [
-      'This project was completed during my internship at Bobos Design. I was responsible for developing the initial concept and moodboard for a bedroom renovation. After finalizing the concept board, I continued with the 3D design development and produced the final 3D renderings. All work was carried out under the supervision and guidance of the principal designer.',
+      'I worked on this bedroom renovation during my internship at Bobos Design, under the supervision of the principal designer. I put together the initial concept and moodboard, then moved into 3D design development and produced the final 3D renderings.',
     ],
     deliverables: ['Concept & Moodboard', '3D Design Development', '3D Renderings'],
     featured: false,
@@ -712,9 +712,9 @@ const DRAFT_BOBOS_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'Ongoing Japanese-inspired shared bedroom for a brother and sister in Pantai Indah Kapuk (Mrs J residence), featuring ample built-in storage for toys and books.',
+      'An ongoing Japanese-inspired shared bedroom for a brother and sister in Pantai Indah Kapuk (Mrs J residence), with built-in storage for toys and books.',
     conceptParagraphs: [
-      'This project was completed during my internship at Bobos Design and is part of the same residential project as the previous room. Designed as a shared bedroom for a brother and sister, the space reflects a different aesthetic from the eldest sibling’s room. The clients requested a more Japanese-inspired feel, with ample built-in storage to accommodate toys and books.',
+      'Part of the same Pantai Indah Kapuk residence as the eldest sibling’s room, this shared bedroom for a brother and sister was developed during my internship at Bobos Design under supervision. The clients asked for a different look here: a Japanese-inspired room with plenty of built-in storage for toys and books.',
     ],
     deliverables: ['Concept Development', 'Built-In Storage 3D', '3D Renderings'],
     featured: false,
@@ -753,9 +753,9 @@ const DRAFT_BOBOS_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'Ongoing commercial showroom design in Gandaria, South Jakarta, highlighting wall panels with rock features and architectural lighting.',
+      'An ongoing showroom project in Gandaria, South Jakarta, centered on rock-feature wall panels and lighting layout.',
     conceptParagraphs: [
-      'This project was already ongoing when I began my internship at Bobos Design. I was tasked with developing a room design that highlighted wall panels with rock features, as well as assisting the senior designer with lighting placement and producing the final rendered images.',
+      'This showroom was already underway when I joined Bobos Design as an intern. Working with the senior designer, I developed a room layout built around rock-feature wall panels, assisted with lighting placement, and produced the final renders.',
     ],
     deliverables: [
       'Feature Wall Room Design',
@@ -798,9 +798,9 @@ const DRAFT_BOBOS_PROJECTS: ProjectSeedInput[] = [
       },
     ],
     brief:
-      'Ongoing concept design for two adjoining office meeting rooms in Gandaria, South Jakarta, balancing visual polish with tight client budget constraints.',
+      'An ongoing concept for two adjoining meeting rooms in Gandaria, South Jakarta, planned to stay within a tight client budget.',
     conceptParagraphs: [
-      'In this project, I was responsible for developing the concept for two adjoining meeting rooms. The challenge was to create an aesthetically pleasing design while maintaining the client’s tight budget constraints.',
+      'During my internship at Bobos Design, I developed the concept for two adjoining meeting rooms under studio supervision. The main constraint was designing a clean, well-finished space while staying within the client’s tight budget.',
     ],
     deliverables: ['Meeting Room Concept', '3D Interior Visualization'],
     featured: false,
@@ -897,17 +897,17 @@ async function main(): Promise<void> {
     _type: 'profile',
     fullName: 'Akifah Destiara "Tiara" Herlambang',
     headline:
-      'Interior architecture grounded in warm timber, natural stone, and disciplined daylight',
+      'Interior and furniture design, from floorplans to 3D renders',
     shortBio:
-      'Fourth-year Interior Design student at Bina Nusantara (BINUS) University based in South Jakarta, Indonesia. Working across residential, retail, workplace, hospitality, and bespoke furniture studies from spatial concept to 3D visualization.',
+      'I am an interior designer at Dekoruma in South Jakarta, working on residential, retail, office, hospitality, and furniture projects.',
     fullBio: [
       makeBlock(
         'bio-1',
-        'Hello, I’m Tiara, a fourth-year Interior Design student at Bina Nusantara (BINUS) University in Jakarta with a strong passion for spatial design, material warmth, and practical craft. My portfolio spans residential, retail, workplace, hospitality, competition, and custom furniture studies.',
+        'My portfolio brings together university studio work, a Daikin Designer Awards entry, freelance residential and office commissions, and furniture assignments. Most projects move from moodboards and AutoCAD drawings into SketchUp, Enscape, and D5 3D renders.',
       ),
       makeBlock(
         'bio-2',
-        'In 2024, my hospitality studio project received the Best Design Award for Interior Design Technology Studio: Hotel at BINUS University. Outside studio coursework, I bring hands-on internship experience across interior design and arts education, and communicate in Bahasa Indonesia, English, and French (B1.1).',
+        'In 2024, my hospitality studio project received the Best Design Award for Interior Design Technology Studio: Hotel at BINUS University. Beyond coursework, I completed internships in interior design at Bobos Design and in arts education at British School Jakarta, and I speak Bahasa Indonesia, English, and French (B1.1).',
       ),
     ],
     portrait: {

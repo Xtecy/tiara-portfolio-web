@@ -58,7 +58,7 @@ export function ProjectsIndexClient({ projects }: ProjectsIndexClientProps) {
       <section className="border border-hairline bg-travertine p-8 md:p-12">
         <p className="spec-label text-umber">Archive · 00 Works Published</p>
         <h2 className="mt-4 font-serif text-3xl leading-[1.15] tracking-[-0.015em] text-ink">
-          Project monograph is currently being curated
+          Projects are currently being added
         </h2>
         <p className="mt-4 max-w-[62ch] text-base leading-[1.65] text-umber">
           Spatial case studies, floorplans, and 3D visualizations will appear

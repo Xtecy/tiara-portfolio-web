@@ -55,7 +55,7 @@ function ProjectDetailFallback() {
   return (
     <div className="mx-auto max-w-[1360px] px-6 py-12 md:px-12 md:py-20 lg:px-16">
       <div className="border-b border-hairline pb-8">
-        <p className="spec-label text-umber">Loading Project Monograph</p>
+        <p className="spec-label text-umber">Loading Project</p>
         <div className="mt-4 h-12 w-2/3 bg-travertine" />
       </div>
       <div className="mt-10 aspect-[16/9] w-full border border-hairline bg-travertine" />
