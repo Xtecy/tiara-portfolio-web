@@ -34,7 +34,7 @@ export default async function HomePage() {
   const displayName = profile?.fullName || 'Tiara Herlambang'
   const headline =
     profile?.headline ||
-    'Interior architecture grounded in warm timber, natural stone, and disciplined daylight'
+    'Interior and furniture design, from floor plans to 3D renders'
   const shortBio =
     profile?.shortBio ||
     'I am an interior designer at Dekoruma in South Jakarta, working on residential, retail, office, hospitality, and furniture projects.'
@@ -86,7 +86,7 @@ export default async function HomePage() {
                 href="/about"
                 className="spec-label inline-block border border-ink bg-transparent px-6 py-3 text-ink transition-colors hover:border-teak hover:text-teak-deep"
               >
-                Practice &amp; Bio
+                About
               </Link>
             </div>
           </div>

@@ -17,6 +17,7 @@ interface ProjectPlateProps {
   index: number
   variant?: 'lead' | 'grid'
   priority?: boolean
+  headingLevel?: 'h2' | 'h3'
 }
 
 export function ProjectPlate({
@@ -24,7 +25,9 @@ export function ProjectPlate({
   index,
   variant = 'grid',
   priority = false,
+  headingLevel = 'h3',
 }: ProjectPlateProps) {
+  const HeadingTag = headingLevel
   const isLead = variant === 'lead'
   const imageWidth = isLead ? 1600 : 1200
   const imageHeight = isLead ? 900 : 800
@@ -93,13 +96,13 @@ export function ProjectPlate({
             )}
           </div>
 
-          <h3
+          <HeadingTag
             className={`mt-2 font-serif leading-[1.12] tracking-[-0.015em] text-ink transition-colors group-hover:text-teak-deep ${
               isLead ? 'text-3xl md:text-4xl' : 'text-2xl md:text-3xl'
             }`}
           >
             {project.title}
-          </h3>
+          </HeadingTag>
 
           {metaParts.length > 0 && (
             <p className="spec-label mt-2 text-umber">

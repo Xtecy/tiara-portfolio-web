@@ -897,7 +897,7 @@ async function main(): Promise<void> {
     _type: 'profile',
     fullName: 'Akifah Destiara "Tiara" Herlambang',
     headline:
-      'Interior and furniture design, from floorplans to 3D renders',
+      'Interior and furniture design, from floor plans to 3D renders',
     shortBio:
       'I am an interior designer at Dekoruma in South Jakarta, working on residential, retail, office, hospitality, and furniture projects.',
     fullBio: [
@@ -917,6 +917,13 @@ async function main(): Promise<void> {
         _ref: portraitAssetId,
       },
       alt: 'Portrait of Akifah Destiara "Tiara" Herlambang',
+      crop: {
+        _type: 'sanity.imageCrop',
+        top: 0.1,
+        bottom: 0,
+        left: 0,
+        right: 0,
+      },
       hotspot: {
         _type: 'sanity.imageHotspot',
         x: 0.5,
@@ -978,8 +985,8 @@ async function main(): Promise<void> {
     tools: [
       'SketchUp',
       'AutoCAD',
-      'Enscape 3D Rendering',
-      'D5 3D Rendering',
+      'Enscape',
+      'D5 Render',
       'Adobe Photoshop',
       'Canva',
     ],

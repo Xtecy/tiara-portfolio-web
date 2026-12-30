@@ -1,5 +1,7 @@
 import Link from 'next/link'
+import { Suspense } from 'react'
 
+import { FooterContactColumn } from '@/components/footer-contact-column'
 import { getProfile } from '@/sanity/lib/queries'
 
 export async function SiteFooter() {
@@ -49,55 +51,59 @@ export async function SiteFooter() {
               contact.phone ||
               contact.instagramUrl ||
               contact.linkedinUrl) && (
-              <div className="space-y-2">
-                <p className="spec-label text-umber">Contact</p>
-                <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
-                  {contact.email && (
-                    <li>
-                      <a
-                        href={`mailto:${contact.email}`}
-                        className="text-ink underline decoration-hairline underline-offset-4 transition-colors hover:text-teak-deep hover:decoration-teak"
-                      >
-                        {contact.email}
-                      </a>
-                    </li>
-                  )}
-                  {contact.phone && (
-                    <li>
-                      <a
-                        href={`tel:${contact.phone.replace(/[^+\d]/g, '')}`}
-                        className="tabular-nums text-ink underline decoration-hairline underline-offset-4 transition-colors hover:text-teak-deep hover:decoration-teak"
-                      >
-                        {contact.phone}
-                      </a>
-                    </li>
-                  )}
-                  {contact.instagramUrl && (
-                    <li>
-                      <a
-                        href={contact.instagramUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-ink underline decoration-hairline underline-offset-4 transition-colors hover:text-teak-deep hover:decoration-teak"
-                      >
-                        Instagram
-                      </a>
-                    </li>
-                  )}
-                  {contact.linkedinUrl && (
-                    <li>
-                      <a
-                        href={contact.linkedinUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-ink underline decoration-hairline underline-offset-4 transition-colors hover:text-teak-deep hover:decoration-teak"
-                      >
-                        LinkedIn
-                      </a>
-                    </li>
-                  )}
-                </ul>
-              </div>
+              <Suspense fallback={null}>
+                <FooterContactColumn>
+                  <div className="space-y-2">
+                    <p className="spec-label text-umber">Contact</p>
+                    <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                      {contact.email && (
+                        <li>
+                          <a
+                            href={`mailto:${contact.email}`}
+                            className="text-ink underline decoration-hairline underline-offset-4 transition-colors hover:text-teak-deep hover:decoration-teak"
+                          >
+                            {contact.email}
+                          </a>
+                        </li>
+                      )}
+                      {contact.phone && (
+                        <li>
+                          <a
+                            href={`tel:${contact.phone.replace(/[^+\d]/g, '')}`}
+                            className="tabular-nums text-ink underline decoration-hairline underline-offset-4 transition-colors hover:text-teak-deep hover:decoration-teak"
+                          >
+                            {contact.phone}
+                          </a>
+                        </li>
+                      )}
+                      {contact.instagramUrl && (
+                        <li>
+                          <a
+                            href={contact.instagramUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-ink underline decoration-hairline underline-offset-4 transition-colors hover:text-teak-deep hover:decoration-teak"
+                          >
+                            Instagram
+                          </a>
+                        </li>
+                      )}
+                      {contact.linkedinUrl && (
+                        <li>
+                          <a
+                            href={contact.linkedinUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-ink underline decoration-hairline underline-offset-4 transition-colors hover:text-teak-deep hover:decoration-teak"
+                          >
+                            LinkedIn
+                          </a>
+                        </li>
+                      )}
+                    </ul>
+                  </div>
+                </FooterContactColumn>
+              </Suspense>
             )}
         </div>
       </div>

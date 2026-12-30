@@ -61,7 +61,7 @@ export function ProjectsIndexClient({ projects }: ProjectsIndexClientProps) {
           Projects are currently being added
         </h2>
         <p className="mt-4 max-w-[62ch] text-base leading-[1.65] text-umber">
-          Spatial case studies, floorplans, and 3D visualizations will appear
+          Spatial case studies, floor plans, and 3D visualizations will appear
           here once published in the portfolio CMS.
         </p>
         <div className="mt-8 flex flex-wrap gap-6 border-t border-hairline pt-6">
@@ -197,7 +197,12 @@ export function ProjectsIndexClient({ projects }: ProjectsIndexClientProps) {
       ) : (
         <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:gap-y-16">
           {filteredProjects.map((project, index) => (
-            <ProjectPlate key={project._id} project={project} index={index} />
+            <ProjectPlate
+              key={project._id}
+              project={project}
+              index={index}
+              headingLevel="h2"
+            />
           ))}
         </div>
       )}
